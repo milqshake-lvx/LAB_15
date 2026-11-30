@@ -23,13 +23,13 @@ int first_task() {
 	char name[50], greeting[70];
 	int count;
 
-	puts("Пожалуйста, введите ваше имя: ");
+	puts("РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІРІРµРґРёС‚Рµ РІР°С€Рµ РёРјСЏ: ");
 	scanf("%49s", name);
 
 	for (int i = 0; name[i] != '\0'; i++) {
 		name[i] = toupper((unsigned char)name[i]);
 	}
-	strcpy(greeting, "Привет, ");
+	strcpy(greeting, "РџСЂРёРІРµС‚, ");
 	strcat(greeting, name);
 	count = 40 - strlen(greeting);
 	for (int i = 0; i < count; i++) {
@@ -46,7 +46,7 @@ int homework() {
 	char str[200];
 	int k = 0;
 
-	puts("Пожалуйста, введите предложение: ");
+	puts("РџРѕР¶Р°Р»СѓР№СЃС‚Р°, РІРІРµРґРёС‚Рµ РїСЂРµРґР»РѕР¶РµРЅРёРµ: ");
 	fgets(str, 200, stdin);
 
 	size_t len = strlen(str);
@@ -57,7 +57,7 @@ int homework() {
 	for (int i = 0; str[i] != '\0'; i++) {
 		if (isupper((unsigned char)str[i])) k++;
 	}
-	printf("Число заглавных букв: %d\n", k);
+	printf("Р§РёСЃР»Рѕ Р·Р°РіР»Р°РІРЅС‹С… Р±СѓРєРІ: %d\n", k);
 	printf("%d", strlen(str));
 
 	return 0;
